@@ -22,5 +22,6 @@ public class AdressBook
         adressBook1.addBuddy(budd1);
         adressBook1.removeBuddy(budd1);
         //adressBook1.addBuddy(budd1);
+        System.out.println("adressBook1");
     }
 }
